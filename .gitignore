@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+**/node_modules/
+**/dist/
+**/target/
+
+# Local encrypted uploads
+securevault-backend/uploads/
+
+# Environment files & logs
+.env
+.env.*
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.iml
+.idea/

@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+/* ===== BACKGROUND IMAGES (per page) ===== */
+.bg-login {
+  background: linear-gradient(rgba(10,12,25,0.55), rgba(10,12,25,0.65)),
+              url('./assets/login_bg.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.bg-register {
+  background: linear-gradient(rgba(10,12,25,0.50), rgba(10,12,25,0.60)),
+              url('./assets/register_bg.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.bg-dashboard {
+  background: linear-gradient(rgba(10,12,25,0.65), rgba(10,12,25,0.75)),
+              url('./assets/dashboard_bg.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.bg-home {
+  background: linear-gradient(rgba(10,12,25,0.50), rgba(10,12,25,0.60)),
+              url('./assets/home_bg.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.bg-share {
+  background: linear-gradient(rgba(10,12,25,0.55), rgba(10,12,25,0.65)),
+              url('./assets/share_bg.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+/* ===== GLASSMORPHISM CARD ===== */
+.glass-card {
+  background: rgba(15, 23, 42, 0.55) !important;
+  backdrop-filter: blur(18px) !important;
+  -webkit-backdrop-filter: blur(18px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.08) !important;
+  color: white !important;
+  transition: box-shadow 0.3s ease;
+}
+.glass-card:hover {
+  box-shadow: 0 12px 50px rgba(59, 130, 246, 0.2), 0 8px 40px rgba(0,0,0,0.5) !important;
+}
+
+/* ===== GLASS INPUTS ===== */
+.glass-input {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  padding: 12px 14px !important;
+  transition: all 0.3s ease !important;
+}
+.glass-input:focus {
+  background: rgba(59, 130, 246, 0.1) !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2), 0 0 12px rgba(59,130,246,0.25) !important;
+  color: #fff !important;
+  outline: none !important;
+}
+.glass-input::placeholder { color: #64748b !important; }
+
+/* ===== GLASS TABLE ===== */
+.glass-table {
+  background: transparent !important;
+  color: #e2e8f0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 6px !important;
+  width: 100% !important;
+}
+.glass-table thead tr th {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #94a3b8 !important;
+  border: none !important;
+  padding: 14px 16px !important;
+  font-size: 12px !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  font-weight: 600 !important;
+}
+.glass-table thead tr th:first-child { border-radius: 10px 0 0 10px; }
+.glass-table thead tr th:last-child  { border-radius: 0 10px 10px 0; }
+.glass-table tbody tr td {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border-top: 1px solid rgba(255,255,255,0.05) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.05) !important;
+  padding: 14px 16px !important;
+  color: #cbd5e1 !important;
+  transition: background 0.2s ease !important;
+}
+.glass-table tbody tr td:first-child { border-left: 1px solid rgba(255,255,255,0.05) !important; border-radius: 10px 0 0 10px !important; }
+.glass-table tbody tr td:last-child  { border-right: 1px solid rgba(255,255,255,0.05) !important; border-radius: 0 10px 10px 0 !important; }
+.glass-table tbody tr:hover td {
+  background: rgba(59, 130, 246, 0.08) !important;
+}
+
+/* ===== NAVBAR ===== */
+.glass-navbar {
+  background: rgba(10, 12, 25, 0.75) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+  padding: 12px 24px !important;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.3) !important;
+}
+
+/* ===== BUTTONS ===== */
+.btn-vault-primary {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6) !important;
+  border: none !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  padding: 12px 20px !important;
+  box-shadow: 0 4px 20px rgba(59,130,246,0.35) !important;
+  transition: all 0.3s ease !important;
+}
+.btn-vault-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(59,130,246,0.5) !important;
+}
+.btn-vault-success {
+  background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+  border: none !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 20px rgba(34,197,94,0.35) !important;
+  transition: all 0.3s ease !important;
+}
+.btn-vault-success:hover { transform: translateY(-2px) !important; }
+
+/* ===== GOOGLE BTN WRAPPER ===== */
+.google-btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+.google-btn-wrapper > div {
+  width: 100% !important;
+}
+
+/* ===== BADGE ===== */
+.vault-badge {
+  background: linear-gradient(135deg, rgba(59,130,246,0.3), rgba(139,92,246,0.3));
+  border: 1px solid rgba(59,130,246,0.4);
+  color: #93c5fd;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp { animation: fadeInUp 0.6s ease both; }
+.animate-delay-1  { animation-delay: 0.1s; }
+.animate-delay-2  { animation-delay: 0.2s; }
