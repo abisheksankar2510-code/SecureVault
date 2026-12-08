@@ -1,7 +1,8 @@
 import axios from "axios";
 import authHeader from "./auth-header";
 
-const API_URL = "http://localhost:8080/api/files";
+const BASE_URL = (import.meta.env.VITE_API_URL || "http://localhost:8080").replace(/\/+$/, "");
+const API_URL = `${BASE_URL}/api/files`;
 
 const uploadFile = (file) => {
   let formData = new FormData();
